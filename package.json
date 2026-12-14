@@ -7,8 +7,8 @@
     "start": "node --require tsconfig-paths/register build/index.js"
   },
   "dependencies": {
-    "@modelcontextprotocol/sdk": "^1.32.0",
-    "zod": "^4.6.6"
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "zod": "^4.6.7"
   },
   "devDependencies": {
     "@types/node": "^20.0.0",
